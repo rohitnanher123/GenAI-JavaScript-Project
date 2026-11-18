@@ -46,4 +46,29 @@ Supported summary types:
 }
 ```
 
-## Run
+## Run Locally
+
+1. Install dependencies:
+
+   `npm install`
+
+2. Configure `.env`:
+
+   `GEMINI_API_KEY=your_api_key`
+
+   `PORT=3003`
+
+3. Start the development server:
+
+   `npm run dev`
+
+4. Open `http://localhost:3003/`
+
+## Learning Outcomes
+
+- Understanding PromptTemplate.
+- Integrating Gemini with LangChain.
+- Using LCEL and `.pipe()`.
+- Executing chains using `.invoke()`.
+- Building AI-powered REST APIs.
+- Handling different summarization requirements.

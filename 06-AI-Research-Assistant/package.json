@@ -1,0 +1,26 @@
+{
+  "name": "06-ai-research-assistant",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@langchain/community": "^1.1.29",
+    "@langchain/core": "^1.4.1",
+    "@langchain/google-genai": "^2.3.6",
+    "@langchain/tavily": "^1.2.1",
+    "dotenv": "^16.6.1",
+    "express": "^5.3.0",
+    "langchain": "^1.6.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

@@ -1,0 +1,49 @@
+
+Healthcare Knowledge Guide
+==========================
+
+Topic: Type 2 Diabetes
+
+Type 2 diabetes is a chronic condition that affects how the body processes blood glucose. It occurs when the body becomes resistant to insulin or does not produce enough insulin.
+
+Common symptoms may include:
+- Increased thirst
+- Frequent urination
+- Increased hunger
+- Fatigue
+- Blurred vision
+- Slow healing of wounds
+
+Risk factors may include:
+- Family history of diabetes
+- Physical inactivity
+- Excess body weight
+- Increasing age
+
+General management approaches include:
+- Regular physical activity
+- Healthy eating habits
+- Blood glucose monitoring
+- Following a healthcare professional's treatment plan
+
+Topic: Hypertension
+
+Hypertension is a condition in which blood pressure remains consistently elevated.
+
+Commonly associated risk factors include:
+- High sodium intake
+- Physical inactivity
+- Family history
+- Excess body weight
+- Smoking
+
+Blood pressure management may involve:
+- Regular blood pressure monitoring
+- Reducing sodium intake
+- Regular physical activity
+- Following prescribed medication plans
+- Consulting healthcare professionals
+
+Important:
+This document is for educational RAG application testing only.
+It is not a substitute for professional medical advice or diagnosis.

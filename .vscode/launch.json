@@ -5,12 +5,98 @@
         {
             "type": "node",
             "request": "launch",
-            "name": "Debug AI Interview Assistant",
-            "skipFiles": [
-                "<node_internals>/**"
-            ],
+            "name": "Debug LLM Interview Assistant",
+            "skipFiles": ["<node_internals>/**"],
             "program": "${workspaceFolder}/01-LLM-Interview-Assistant/src/server.js",
             "cwd": "${workspaceFolder}/01-LLM-Interview-Assistant"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Debug LLM Text Analyzer",
+            "skipFiles": ["<node_internals>/**"],
+            "program": "${workspaceFolder}/02-LLM-Text-Analyzer/src/server.js",
+            "cwd": "${workspaceFolder}/02-LLM-Text-Analyzer"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Debug LangChain Email Generator",
+            "skipFiles": ["<node_internals>/**"],
+            "program": "${workspaceFolder}/03-LangChain-Email-Generator/src/server.js",
+            "cwd": "${workspaceFolder}/03-LangChain-Email-Generator"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Debug LangChain Document Summarizer",
+            "skipFiles": ["<node_internals>/**"],
+            "program": "${workspaceFolder}/04-LangChain-Document-Summarizer/src/server.js",
+            "cwd": "${workspaceFolder}/04-LangChain-Document-Summarizer"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Debug AI Calculator Agent",
+            "skipFiles": ["<node_internals>/**"],
+            "program": "${workspaceFolder}/05-AI-Calculator-Agent/src/server.js",
+            "cwd": "${workspaceFolder}/05-AI-Calculator-Agent"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Debug AI Research Assistant",
+            "skipFiles": ["<node_internals>/**"],
+            "program": "${workspaceFolder}/06-AI-Research-Assistant/src/server.js",
+            "cwd": "${workspaceFolder}/06-AI-Research-Assistant"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Debug Personal AI Assistant",
+            "skipFiles": ["<node_internals>/**"],
+            "program": "${workspaceFolder}/07-Personal-AI-Assistant/src/server.js",
+            "cwd": "${workspaceFolder}/07-Personal-AI-Assistant"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Debug Human Approval Agent",
+            "skipFiles": ["<node_internals>/**"],
+            "program": "${workspaceFolder}/08-Human-Approval-Agent/src/server.js",
+            "cwd": "${workspaceFolder}/08-Human-Approval-Agent"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Debug Healthcare RAG Assistant",
+            "skipFiles": ["<node_internals>/**"],
+            "program": "${workspaceFolder}/09-Healthcare-RAG-Assistant/src/server.js",
+            "cwd": "${workspaceFolder}/09-Healthcare-RAG-Assistant"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Debug PDF Question Answering",
+            "skipFiles": ["<node_internals>/**"],
+            "program": "${workspaceFolder}/10-PDF-Question-Answering/src/server.js",
+            "cwd": "${workspaceFolder}/10-PDF-Question-Answering"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Debug Custom MCP Server",
+            "skipFiles": ["<node_internals>/**"],
+            "program": "${workspaceFolder}/11-Custom-MCP-Server/src/server.js",
+            "cwd": "${workspaceFolder}/11-Custom-MCP-Server"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Debug MCP AI Client",
+            "skipFiles": ["<node_internals>/**"],
+            "program": "${workspaceFolder}/12-MCP-AI-Client/src/server.js",
+            "cwd": "${workspaceFolder}/12-MCP-AI-Client"
         }
     ]
 }
